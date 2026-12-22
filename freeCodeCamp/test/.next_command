@@ -89,3 +89,6 @@ mkdir images
 cd images
 touch background.jpg
 cd ../../..
+ls --color=auto
+more images
+cd images
