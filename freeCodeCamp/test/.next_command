@@ -49,3 +49,21 @@ mv lato.ttf fonts
 mv menlo.otf fonts
 find
 mkdir client
+mkdir client/Fiona
+rm client/Fiona
+rm --help
+ls --color=auto
+more client
+cd client
+ls --color=auto
+rm fiona
+rm Fiona
+more Fiona
+ls --color=auto
+cd Fiona
+ls --color=auto
+cd ..
+rmdir Fiona
+ls --color=auto
+cd ..
+mkdir client/src
