@@ -36,3 +36,4 @@ mv roboto.font roboto.woff
 cd website
 cd ..
 mv roboto.font roboto.woff
+ls --color=auto
