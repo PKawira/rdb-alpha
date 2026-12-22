@@ -37,3 +37,4 @@ cd website
 cd ..
 mv roboto.font roboto.woff
 ls --color=auto
+mv lato.font lato.ttf
