@@ -92,3 +92,5 @@ cd ../../..
 ls --color=auto
 more images
 cd images
+ls --color=auto
+ls --color=auto
