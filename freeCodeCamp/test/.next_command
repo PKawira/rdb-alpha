@@ -27,3 +27,12 @@ ls --color=auto
 cd ..
 las
 ls --color=auto
+cd images
+ls --color=auto
+touch header.png
+touch footer.jpeg
+ls --color=auto
+mv roboto.font roboto.woff
+cd website
+cd ..
+mv roboto.font roboto.woff
