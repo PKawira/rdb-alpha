@@ -67,3 +67,5 @@ rmdir Fiona
 ls --color=auto
 cd ..
 mkdir client/src
+mv index.html clienr/src
+mv index.html client/src
