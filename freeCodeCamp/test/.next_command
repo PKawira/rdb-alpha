@@ -83,3 +83,5 @@ find
 cdclient
 cd client
 mkdir assets
+ls --color=auto
+cd assets
